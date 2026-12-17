@@ -59,6 +59,12 @@ Hackathon project for managing delivery tariffs, built with a Django REST Framew
 
 [Backend repository](https://github.com/v1tush/master-tariff-backend) · [Frontend repository](https://github.com/v1tush/master-tariff-frontend) · [Backend commit history](https://github.com/v1tush/master-tariff-backend/commits/main) · [Frontend commit history](https://github.com/v1tush/master-tariff-frontend/commits/main)
 
+### [Ancestory AI Agent](https://github.com/memgraal/Ancestory-AI-agent)
+
+An AI-assisted team prototype for Yandex Lyceum that searches historical records and helps users verify family connections.
+
+[Screencast](https://disk.yandex.ru/i/GVFn1IjV0yA7Tw) · [My commits](https://github.com/memgraal/Ancestory-AI-agent/commits/main/?author=v1tush)
+
 ## Technical Stack
 
 ### Languages
