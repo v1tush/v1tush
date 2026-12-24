@@ -23,6 +23,8 @@
 
 I'm a Python backend developer interested in building reliable web services and exploring AI/ML tools.
 
+My site: v1tush.dev
+
 ## Teaching
 
 I teach Python to school students and university learners, with a focus on clear explanations and hands-on practice. [Read student reviews on Avito](https://www.avito.ru/moskva/predlozheniya_uslug/repetitor_python_i_ai_obuchenie_onlayn_3655060797).
