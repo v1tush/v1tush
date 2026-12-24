@@ -23,7 +23,7 @@
 
 I'm a Python backend developer interested in building reliable web services and exploring AI/ML tools.
 
-My site: v1tush.dev
+[My site](https://v1tush.dev)
 
 ## Teaching
 
